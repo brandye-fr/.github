@@ -5,9 +5,9 @@
 
   <p><strong>The best salesperson, in every online store.</strong></p>
 
-  <p><a href="https://apps.shopify.com/brandye-quiz-ai-recommendation"><img src="./shopify-app-store-badge.svg" alt="Find it on the Shopify App Store" height="40" align="middle" /></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="./built-for-shopify-dark.svg" /><img src="./built-for-shopify-light.svg" alt="Built for Shopify" height="30" align="middle" /></picture></p>
+  <p><a href="https://apps.shopify.com/brandye-quiz-ai-recommendation?utm_source=github.com&amp;utm_medium=referral&amp;utm_content=org-profile"><img src="./shopify-app-store-badge.svg" alt="Available on the Shopify App Store" height="40" align="middle" /></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="./built-for-shopify-dark.svg" /><img src="./built-for-shopify-light.svg" alt="Built for Shopify" height="30" align="middle" /></picture></p>
 
-  <p>★★★★★ 5.0 (<a href="https://apps.shopify.com/brandye-quiz-ai-recommendation/reviews">13 reviews</a>) &nbsp;·&nbsp; <a href="https://brandye.com">brandye.com</a> · <a href="https://help.brandye.com">Help center</a></p>
+  <p>★★★★★ 5.0 (<a href="https://apps.shopify.com/brandye-quiz-ai-recommendation/reviews?utm_source=github.com&amp;utm_medium=referral&amp;utm_content=org-profile">13 reviews</a>) &nbsp;·&nbsp; <a href="https://brandye.com">brandye.com</a> · <a href="https://help.brandye.com">Help center</a></p>
 </div>
 
 ---
